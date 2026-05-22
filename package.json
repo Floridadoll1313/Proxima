@@ -68,13 +68,13 @@
         }
     },
     "dependencies": {
-        "@modelcontextprotocol/sdk": "^1.25.3",
+        "@modelcontextprotocol/sdk": "^1.26.0",
         "ws": "^8.20.0",
         "zod": "^4.3.6"
     },
     "devDependencies": {
         "concurrently": "^9.2.1",
-        "electron": "^33.4.11",
+        "electron": "^39.8.5",
         "electron-builder": "^25.1.8",
         "http-server": "^14.1.1"
     }
